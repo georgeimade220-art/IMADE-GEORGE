@@ -1,0 +1,82 @@
+// Classes
+class Student {
+    constructor(firstName, lastName, age, dept) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.age = age;
+        this.dept = dept;
+    }
+
+    introduce() {
+        return Hi, I'm ${this.firstName} ${this.lastName}, ${this.age} years old, studying ${this.dept}.;
+    }
+}
+
+const me = new Student("George", "Imade", 21, "Computer Science");
+console.log(me.introduce());
+
+
+// Arrow Functions
+const multiply = (a, b) => a * b;
+console.log("Multiply:", multiply(7, 3));
+
+const sayHi = name => Hi ${name}, welcome!;
+console.log(sayHi("George"));
+
+
+// Variables
+let score = 85;
+const school = "Babcock University";
+
+console.log(School: ${school}, Score: ${score});
+score = 90;
+console.log("Updated Score:", score);
+
+
+// Array Methods
+const grades = [65, 70, 85, 90, 100];
+
+const passed = grades.filter(g => g >= 70);
+console.log("Passed:", passed);
+
+const add5 = grades.map(g => g + 5);
+console.log("After Adding 5:", add5);
+
+const total = grades.reduce((acc, g) => acc + g, 0);
+console.log("Total:", total);
+
+
+// Destructuring
+const person = { firstName: "George", lastName: "Imade", age: 21, country: "Nigeria" };
+const { firstName, lastName, country } = person;
+console.log(${firstName} ${lastName} from ${country});
+
+const nums = [10, 15, 20];
+const [a, b] = nums;
+console.log("a:", a, "b:", b);
+
+
+// Modules (simulated inline)
+const calc = {
+    add: (x, y) => x + y,
+    sub: (x, y) => x - y
+};
+console.log("Add:", calc.add(4, 6));
+console.log("Subtract:", calc.sub(10, 3));
+
+
+// Ternary Operator
+const age = 21;
+const status = age >= 18 ? "Adult" : "Minor";
+console.log("Status:", status);
+
+
+// Spread Operator
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5];
+const combined = [...arr1, ...arr2];
+console.log("Combined:", combined);
+
+const studentInfo = { firstName: "George", lastName: "Imade" };
+const extraInfo = { ...studentInfo, dept: "Computer Science", year: "200 Level" };
+console.log(extraInfo);
